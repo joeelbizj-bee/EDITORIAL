@@ -1,0 +1,7 @@
+{
+  "name": "Editorial Model Transformer",
+  "description": "Transform your portrait into a high-end editorial fashion photo with luxury casual wear and custom accessories while preserving your authentic facial features.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
